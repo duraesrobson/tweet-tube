@@ -1,0 +1,27 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Máquina e segredos (não versionar)
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.kotlin/
+
+# Sistema
+.DS_Store
+Thumbs.db
